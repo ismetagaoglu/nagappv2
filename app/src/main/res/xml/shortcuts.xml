@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="quick_add_text"
+        android:enabled="true"
+        android:icon="@drawable/ic_launcher_foreground"
+        android:shortcutShortLabel="@string/shortcut_quick_add_short"
+        android:shortcutLongLabel="@string/shortcut_quick_add_long">
+        <intent
+            android:action="com.example.action.QUICK_ADD"
+            android:targetPackage="com.aistudio.durt.bxzaq"
+            android:targetClass="com.example.ui.screens.QuickAddActivity" />
+    </shortcut>
+    <shortcut
+        android:shortcutId="quick_add_voice"
+        android:enabled="true"
+        android:icon="@drawable/ic_mic"
+        android:shortcutShortLabel="@string/shortcut_quick_add_voice_short"
+        android:shortcutLongLabel="@string/shortcut_quick_add_voice_long">
+        <intent
+            android:action="com.example.action.QUICK_ADD_VOICE"
+            android:targetPackage="com.aistudio.durt.bxzaq"
+            android:targetClass="com.example.ui.screens.QuickAddActivity">
+            <extra android:name="START_VOICE" android:value="true" />
+        </intent>
+    </shortcut>
+</shortcuts>

@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Dürt</string>
+    <string name="shortcut_quick_add_short">Yazıyla Ekle</string>
+    <string name="shortcut_quick_add_long">Hızlı Hatırlatıcı Ekle</string>
+    <string name="shortcut_quick_add_voice_short">Sesle Ekle</string>
+    <string name="shortcut_quick_add_voice_long">Sesli Hatırlatıcı Ekle</string>
+</resources>
